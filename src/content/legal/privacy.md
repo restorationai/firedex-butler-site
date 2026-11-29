@@ -30,11 +30,19 @@ We collect only what's necessary to respond to you and schedule work. That falls
 
 ## How We Use Your Information
 
-We use the information you provide to respond to your inquiry, schedule on-site estimates, document loss details for insurance purposes, and communicate with you throughout the restoration process. We do not use your contact information for marketing campaigns or add you to mailing lists without your explicit consent.
+We use the information you provide to respond to your inquiry, schedule on-site estimates, document loss details for insurance purposes, and communicate with you throughout the restoration process. We only contact you about your request or services you asked about, and we do not add you to mailing lists without your explicit consent.
 
 ## How We Share Your Information
 
 We do not sell, rent, or trade your personal information to third parties. The only circumstance under which we share your information with an outside party, such as your insurance carrier or a subcontractor involved in your project, is with your direct authorization. When insurance coordination is part of the job, we share only the documentation necessary to process your claim.
+
+## Text Messaging and Mobile Information
+
+FireDEX Butler, Inc. sends text messages to people who give us their mobile number on our website forms or who ask us to contact them. We text you about your request: appointment scheduling and reminders, technician arrival times, job updates, and service follow-up after the job, such as a request to review our work.
+
+By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to receive text messages from FireDEX Butler, Inc. Consent to receive texts is not a condition of any purchase. Message frequency varies. Msg and data rates may apply. Reply STOP to opt out, HELP for help, or call us at (724) 452-7400. Full texting terms are in our [Terms of Service](/terms/).
+
+Mobile phone numbers and text message opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Text messaging originator opt-in data and consent will not be shared with any third parties. FireDEX Butler, Inc. collects your mobile number and your text opt-in consent (including when and how you gave it) only to send the messages you agreed to receive and to honor opt-out requests.
 
 ## Data Retention
 

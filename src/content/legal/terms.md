@@ -46,6 +46,19 @@ When you authorize us to communicate with your insurance carrier, we will share 
 
 FireDEX Butler, Inc. carries appropriate licensure and insurance as required under Pennsylvania law. Our liability is limited to the scope of work described in your signed work-authorization form. We are not responsible for pre-existing conditions, damage caused by delayed reporting of a loss, or outcomes resulting from work performed by other contractors before or after our involvement.
 
+## SMS / Text Messaging Terms
+
+FireDEX Butler, Inc. runs the FireDEX Butler customer care text program for customers and people who ask us to contact them about our services. By providing your mobile number and opting in (for example, by checking the text consent box on our contact or estimate form, or by asking us on a call to text you), you agree to these terms.
+
+- **Program:** FireDEX Butler customer care texts about your request: confirmations, scheduling, appointment reminders, technician arrival times, job updates, and follow-up after the job. We do not send marketing texts to anyone who has not separately opted in to them.
+- **Message frequency:** Message frequency varies.
+- **Cost:** Msg and data rates may apply.
+- **Opting out and help:** Reply STOP to opt out, HELP for help. After STOP you will receive one final message confirming you have been unsubscribed, and no further texts will be sent unless you opt in again.
+- **Support:** call us at (724) 452-7400 or email mail@firedex.net.
+- **Not a condition of purchase:** consent to receive text messages is not a condition of purchasing any goods or services from us.
+- **Carriers:** Carriers are not liable for delayed or undelivered messages.
+- **Privacy:** we never share or sell your mobile number or your text messaging opt-in data and consent with third parties or affiliates for marketing purposes. See our [Privacy Policy](/privacy/).
+
 ## Dispute Resolution
 
 If a dispute arises, we ask that you contact us directly first, most concerns can be resolved quickly. Disputes that cannot be resolved informally are subject to the laws of the Commonwealth of Pennsylvania, with venue in Butler County.
