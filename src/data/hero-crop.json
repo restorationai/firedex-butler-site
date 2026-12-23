@@ -1,0 +1,23 @@
+{
+  "src": "/images/hero-bg.webp",
+  "phone": "/images/hero-bg-phone.webp",
+  "v": "20261221",
+  "hero_sha": "fb50f904ea2fc87a7cb825c092c62e56e28a3578f943541c2155b3453f9f145e",
+  "subject": "FireDEX Butler service vans with crew",
+  "box": [
+    0.0645,
+    0.2359,
+    0.9355,
+    0.7984
+  ],
+  "fits": true,
+  "whole": false,
+  "aspect": 1.35,
+  "rect": [
+    453,
+    276,
+    1116,
+    767
+  ],
+  "keep_top": 0.8
+}
