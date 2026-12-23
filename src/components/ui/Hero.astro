@@ -45,7 +45,7 @@ const p4V = p4Phone ? (String(p4Layout.phone || "A").trim().toUpperCase() === "B
         <div class="absolute inset-0 bg-gradient-to-b from-white/0 via-white/55 via-55% to-white to-90%"></div>
       </div>
     )}
-    <div class={p4Phone ? (p4V === "B" ? "absolute inset-0 z-0 max-md:relative max-md:w-full max-md:aspect-[27/20] max-md:max-h-[40vh] max-md:[mask-image:linear-gradient(to_bottom,#000_62%,transparent)]" : "absolute inset-0 z-0 max-md:relative max-md:w-full max-md:aspect-[27/20] max-md:max-h-[40vh]") : "absolute inset-0 z-0"} data-hero-media={p4Phone ? "" : undefined} data-hero-variant={p4Phone ? p4V : undefined}>
+    <div class={p4Phone ? (p4V === "B" ? "absolute inset-0 z-0 max-md:relative max-md:w-full max-md:aspect-[27/20] max-md:max-h-[40vh] max-md:[@media(max-height:760px)]:max-h-[31vh] max-md:[mask-image:linear-gradient(to_bottom,#000_62%,transparent)]" : "absolute inset-0 z-0 max-md:relative max-md:w-full max-md:aspect-[27/20] max-md:max-h-[40vh] max-md:[@media(max-height:760px)]:max-h-[31vh]") : "absolute inset-0 z-0"} data-hero-media={p4Phone ? "" : undefined} data-hero-variant={p4Phone ? p4V : undefined}>
       {p4Phone ? (
         <picture class="block w-full h-full">
           <source media="(max-width: 767px)" srcset={p4Phone} />
