@@ -118,6 +118,7 @@
     "Black Mold Removal",
     "Crawl Space Mold Removal",
     "Emergency Mold Removal",
+    "HEPA Vacuuming",
     "Mold Cleaning",
     "Mold Damage Restoration",
     "Mold Issue",
@@ -125,8 +126,11 @@
     "Water Damage Mold Removal"
   ],
   "odor-removal": [
+    "Cigarette Smoke Odor Removal",
+    "Musty Odor Removal",
     "Odor Control",
     "Odor Control & Deodorization",
+    "Pet Odor Removal",
     "Smoke & Odor Removal"
   ],
   "reconstruction": [
@@ -146,6 +150,7 @@
   ],
   "smoke-damage-restoration": [
     "Dry Ice Blasting",
+    "Soot Cleaning",
     "Soot Removal"
   ],
   "storm-damage-restoration": [
@@ -157,6 +162,9 @@
     "Storm Flood Cleanup",
     "Wind Damage Repair",
     "Wind Damage Restoration"
+  ],
+  "trauma-scene-cleanup": [
+    "Crime Scene Cleanup"
   ],
   "water-damage-restoration": [
     "Air Scrubbing",
